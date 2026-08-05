@@ -1,0 +1,38 @@
+body{
+    background:#f8f9fa;
+}
+
+.hero{
+    background:#198754;
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.feature-card{
+    transition:.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    background:#198754;
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.card{
+    border-radius:15px;
+}
+
+footer{
+    margin-top:50px;
+}
